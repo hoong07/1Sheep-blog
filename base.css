@@ -28,11 +28,6 @@
 
 html {
     box-sizing: border-box;
-    background-image: url(./assets/bgi.jpg);
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-attachment: fixed;
 }
 *,
 *::before,
@@ -41,6 +36,18 @@ html {
     margin: 0;
     padding: 0;
     list-style: none;
+}
+
+body {
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: url(./assets/bgi.jpg) center / cover no-repeat;
+    z-index: -1;
 }
 
 img,video {
